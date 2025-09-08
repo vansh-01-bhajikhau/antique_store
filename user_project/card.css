@@ -1,0 +1,129 @@
+/* Vintage product card */
+.vintage-card {
+  background: #f8f4e8; /* parchment tone */
+  border: 2px solid #c0a97a; /* antique gold border */
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  font-family: 'Merriweather', serif; /* classic old font */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vintage-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Image styling */
+.vintage-img {
+  max-width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border: 2px solid #d8c49c;
+  border-radius: 6px;
+  background: #fff;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.vintage-card:hover .vintage-img {
+  transform: scale(1.05);
+}
+
+/* Title */
+.vintage-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #5a4632;
+  margin-bottom: 8px;
+  text-transform: capitalize;
+}
+
+/* Price */
+.vintage-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #8b6f47;
+  margin-bottom: 12px;
+  font-family: 'Cinzel', serif; /* elegant royal font */
+  letter-spacing: 1px;
+}
+
+/* Button */
+.btn-vintage {
+  background-color: #8b6f47;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-vintage:hover {
+  background-color: #5a4d3b;
+  transform: scale(1.05);
+}
+
+.btn-more{
+  background-color: black;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-more:hover {
+  background-color: grey;
+  transform: scale(1.05);
+}
+
+
+.btn-more a{
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+/* vintage details */
+.vintage-detail {
+  font-family: 'Merriweather', serif;
+  background: #f8f4e8;
+  padding: 30px;
+  border: 2px solid #c0a97a;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.vintage-detail-img img {
+  border: 3px solid #d8c49c;
+  background: #fff;
+}
+
+.vintage-title {
+  font-family: 'Cinzel', serif;
+  color: #5a4632;
+  margin-bottom: 10px;
+}
+
+.vintage-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #8b6f47;
+  margin-bottom: 20px;
+}
+
+.vintage-specs li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #4a3a29;
+}
+
+
+.footer_img{
+    width: 300px;
+}

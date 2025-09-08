@@ -1,0 +1,85 @@
+/* Antique Light Theme Styles */
+
+/* Backgrounds */
+.antique-light-bg {
+  background-color: #f8f4e9; /* light parchment beige */
+  color: #3b2c2c;           /* dark brown text */
+}
+
+/* Headings */
+.antique-light-heading {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+  color: #8a6d3b; /* warm antique gold-brown */
+}
+
+/* Paragraphs */
+.antique-light-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #3b2c2c;
+}
+
+/* Divider line */
+.antique-light-divider {
+  width: 80px;
+  height: 2px;
+  background-color: #c9a23f;
+  margin: 1rem auto;
+}
+
+/* Button style */
+.antique-light-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 1px solid #8a6d3b;
+  color: #8a6d3b;
+  background: transparent;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.antique-light-btn:hover {
+  background-color: #8a6d3b;
+  color: #f8f4e9;
+}
+
+/* Image styling */
+.antique-light-img {
+  border: 3px solid #c9a23f;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(139, 109, 59, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.antique-light-img:hover {
+  transform: scale(1.03);
+}
+
+/* Form inputs */
+.antique-light-input {
+  background-color: #fff;
+  border: 1px solid #c9a23f;
+  color: #3b2c2c;
+  border-radius: 8px;
+  padding: 10px 12px;
+  transition: all 0.3s ease;
+}
+
+.antique-light-input:focus {
+  outline: none;
+  border-color: #8a6d3b;
+  box-shadow: 0 0 8px rgba(139, 109, 59, 0.4);
+}
+
+.antique-light-input::placeholder {
+  color: #7a6a56;
+  font-style: italic;
+}
+
+/* Section spacing */
+.antique-light-section {
+  padding: 4rem 2rem;
+}

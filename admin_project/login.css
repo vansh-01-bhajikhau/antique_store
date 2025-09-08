@@ -1,0 +1,46 @@
+.box{
+    width: 400px;
+    height: 400px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:50%;
+    backdrop-filter: blur(10px);
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+body{
+    background: url("form.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+.social-media{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.social-media i{
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.social-media i:hover{
+    font-size: 30px;
+    color: blue;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+

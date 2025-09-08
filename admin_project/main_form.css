@@ -1,0 +1,34 @@
+body{
+    background: url("form.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+.form-col{
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    backdrop-filter: blur(10px);
+    box-shadow: 10px 10px 10px black;
+}
+
+.social-media{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.social-media i{
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-media i:hover{
+    font-size: 35px;
+    color: blue;
+}
