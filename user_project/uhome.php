@@ -9,7 +9,7 @@ include 'uheader.php';
         <div class="carousel-inner">
             <!-- Slide 1 -->
             <div class="carousel-item active">
-                <img src="clint_pics/images/shop1.png" class="d-block w-100 hero-img" alt="Antique Shop 1">
+                <img src="client_pics/images/shop1.png" class="d-block w-100 hero-img" alt="Antique Shop 1">
                 <div class="carousel-caption d-flex flex-column justify-content-center">
                     <h1 class="fw-bold text-white">Discover Timeless Treasures</h1>
                     <p class="fst-italic">Unique antiques curated from across the world</p>
@@ -18,7 +18,7 @@ include 'uheader.php';
             </div>
             <!-- Slide 2 -->
             <div class="carousel-item">
-                <img src="clint_pics/images/shop2.png" class="d-block w-100 hero-img" alt="Antique Shop 2">
+                <img src="client_pics/images/shop2.png" class="d-block w-100 hero-img" alt="Antique Shop 2">
                 <div class="carousel-caption d-flex flex-column justify-content-center">
                     <h1 class="fw-bold text-white">Bring History Home</h1>
                     <p class="fst-italic">Rare finds for collectors and enthusiasts</p>
@@ -27,7 +27,7 @@ include 'uheader.php';
             </div>
             <!-- Slide 3 -->
             <div class="carousel-item">
-                <img src="clint_pics/images/shop3.jpg" class="d-block w-100 hero-img" alt="Antique Shop 3">
+                <img src="client_pics/images/shop3.jpg" class="d-block w-100 hero-img" alt="Antique Shop 3">
                 <div class="carousel-caption d-flex flex-column justify-content-center">
                     <h1 class="fw-bold text-white">Every Piece Tells a Story</h1>
                     <p class="fst-italic">From the Victorian era to Art Deco elegance</p>
@@ -74,7 +74,7 @@ include 'uheader.php';
             <!-- Category 1 -->
             <div class="col-md-4">
                 <div class="product-card">
-                    <img src="clint_pics/phones/phone1.jpg" alt="Antique Phones" class="img-fluid">
+                    <img src="client_pics/phones/phone1.jpg" alt="Antique Phones" class="img-fluid">
                     <div class="product-overlay">
                         <h5>Antique Phones</h5>
                         <p class="price">Classic rotary & vintage telephones</p>
@@ -86,7 +86,7 @@ include 'uheader.php';
             <!-- Category 2 -->
             <div class="col-md-4">
                 <div class="product-card">
-                    <img src="clint_pics/brass_ware/brass1.jpg" alt="Brass Items" class="img-fluid">
+                    <img src="client_pics/brass_ware/brass1.jpg" alt="Brass Items" class="img-fluid">
                     <div class="product-overlay">
                         <h5>Brass Items</h5>
                         <p class="price">Handcrafted brass lamps & artifacts</p>
@@ -98,7 +98,7 @@ include 'uheader.php';
             <!-- Category 3 -->
             <div class="col-md-4">
                 <div class="product-card">
-                    <img src="clint_pics/decor/decor8.jpg" alt="Antique Idols" class="img-fluid">
+                    <img src="client_pics/decor/decor8.jpg" alt="Antique Idols" class="img-fluid">
                     <div class="product-overlay">
                         <h5>Antique Idols</h5>
                         <p class="price">Sacred and artistic bronze & stone idols</p>
@@ -176,7 +176,7 @@ include 'uheader.php';
                 <a href="uproduct.php" class="btn btn-dark mt-3">Explore Collection</a>
             </div>
             <div class="col-md-6 text-center" data-aos="fade-left">
-                <img src="./clint_pics/images/ad3.jpg" class="img-fluid rounded shadow" alt="Our Story">
+                <img src="./client_pics/images/ad3.jpg" class="img-fluid rounded shadow" alt="Our Story">
             </div>
         </div>
 

@@ -42,7 +42,7 @@ if (isset($_SESSION['username'])) {
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container-fluid rr">
             <a class="navbar-brand" href="#">
-                <img src="clint_pics/logo/logo_bhai.png" alt="Antique Logo" height="50">
+                <img src="client_pics/logo/logo_bhai.png" alt="Antique Logo" height="50">
                 <span style="color:gold;">VBA</span> <span> <?php
                             if($loggedin){
                                 echo "$uname";

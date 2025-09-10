@@ -3,7 +3,7 @@
      <div class="container mx-auto text-center space-y-6 py-4">
          <div class="row justify-content-center align-items-center">
              <div class="col-4">
-                 <img src="./clint_pics/logo/bhai.png" alt="VBA Collections Logo" class="footer_img" style="width:400px;">
+                 <img src="./client_pics/logo/bhai.png" alt="VBA Collections Logo" class="footer_img" style="width:400px;">
              </div>
 
              <div class="col-4">
